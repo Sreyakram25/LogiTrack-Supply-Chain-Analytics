@@ -1,4 +1,4 @@
-:::writing{variant="document" id="62841"}
+
 
 # LogiTrack – Supply Chain & Inventory Analytics Dashboard
 
@@ -55,4 +55,3 @@ This project demonstrates practical skills in data cleaning, data modelling, DAX
 ---
 
 **Developed as a Data Analytics Portfolio Project.**
-:::
